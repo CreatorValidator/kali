@@ -38,7 +38,8 @@ const migrationFiles = [
   "supabase/migrations/add_user_ends_at_to_stakes.sql",
   "supabase/migrations/adjust_wallet_balance.sql",
   "supabase/migrations/support.sql",
-  "supabase/migrations/20261228_add_connected_app_email.sql"
+  "supabase/migrations/20261228_add_connected_app_email.sql",
+  "supabase/migrations/20261228_create_storage_buckets.sql"
 ];
 
 async function run() {
