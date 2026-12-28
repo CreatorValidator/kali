@@ -37,7 +37,8 @@ const migrationFiles = [
   "add_duration.sql",
   "supabase/migrations/add_user_ends_at_to_stakes.sql",
   "supabase/migrations/adjust_wallet_balance.sql",
-  "supabase/migrations/support.sql"
+  "supabase/migrations/support.sql",
+  "supabase/migrations/20261228_add_connected_app_email.sql"
 ];
 
 async function run() {
